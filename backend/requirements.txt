@@ -1,0 +1,17 @@
+flask>=3.0.0
+flask-socketio>=5.3.6
+flask-cors>=4.0.1
+simple-websocket>=1.0.0
+opencv-python>=4.9.0.80
+mediapipe>=0.10.14
+numpy>=1.26.4
+scipy>=1.13.0
+pandas>=2.2.2
+scikit-learn>=1.5.0
+joblib>=1.4.0
+ai-edge-litert>=1.0
+apscheduler>=3.10.4
+google-genai>=3.8.0
+elevenlabs>=1.9.0
+python-dotenv>=1.0.1
+requests>=2.31.0

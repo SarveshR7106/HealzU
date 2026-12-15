@@ -1,0 +1,45 @@
+{
+    "architecture": "CNN_BiLSTM_Temporal_Attention",
+    "input_shape": [
+        30,
+        19
+    ],
+    "features": [
+        "bpm",
+        "spo2",
+        "bpm_valid",
+        "spo2_valid",
+        "ir",
+        "red",
+        "ax",
+        "ay",
+        "az",
+        "gx",
+        "gy",
+        "gz",
+        "roll",
+        "pitch",
+        "accel_magnitude",
+        "mic_average",
+        "mic_rms",
+        "mic_peak_to_peak",
+        "mic_saturated"
+    ],
+    "targets": [
+        "physiological_state",
+        "movement_state",
+        "audio_state"
+    ],
+    "output_classes": {
+        "physiological_state": 2,
+        "movement_state": 1,
+        "audio_state": 1
+    },
+    "single_class_heads": [
+        "movement_state",
+        "audio_state"
+    ],
+    "training_windows": 15,
+    "validation_windows": 6,
+    "labels_are_pseudo_labels": true
+}
